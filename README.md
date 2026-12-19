@@ -1,5 +1,26 @@
 # TP Final MO3D
 
+**English** · [Español](#español)
+
+## English
+
+Final practical project made in Unity 2022.3 (February and March 2024). It is an action game set in a temple where the player fights zombies with a sword: when all the zombies of a level are killed, the next level opens.
+
+It has a start menu and two levels. The scripts in `Assets/Scrips/` were written in C# by me; the scenery (Sun Temple), the character model and the zombies are external assets.
+
+**Main features**
+- Zombie spawner that places a configurable number of enemies at random positions and tracks their deaths through callbacks.
+- Zombie behavior based on distance to the player: wandering, chasing and attacking.
+- Controls: WASD to move, mouse for camera, Space to jump, left click to attack, P to pause.
+
+**Tech stack:** Unity 2022.3, C#.
+
+> The complete documentation (setup, architecture and details) is in Spanish below.
+
+---
+
+## Español
+
 Trabajo práctico final que hice en Unity 2022.3 (febrero y marzo de 2024). Es un juego de acción en un templo donde el jugador pelea con una espada contra zombis: cuando mata a todos los del nivel pasa al siguiente, y si se queda sin vida aparece la pantalla de Game Over.
 
 Tiene un menú inicial y dos niveles. Los scripts de `Assets/Scrips/` los escribí yo en C#; el escenario (Sun Temple), el modelo del personaje y los zombis son assets externos.
